@@ -1,6 +1,10 @@
 # LogicalSpot Computer Centre – Institute Management System
 
 A Windows Forms desktop application developed for **LogicalSpot Computer Centre, Ahmedgarh** to streamline daily administrative operations including student enrollment, attendance, fee management, and digital certificate handling.
+<img width="670" height="654" alt="image" src="https://github.com/user-attachments/assets/36dcc265-5691-448e-b4f6-744386e87776" />
+<img width="1054" height="615" alt="image" src="https://github.com/user-attachments/assets/e6414321-0dd2-492d-a563-fb67e8811b2c" />
+
+
 
 ## Key Features
 - **Student Records Management:** Add, update, and maintain complete student profiles and enrollment details.
